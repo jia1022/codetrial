@@ -198,7 +198,7 @@
 # it takes a `ByteStreamOpened` room event, and the reader that event carries
 # sits in a `TakeCell` whose constructor the SDK keeps private, so no test can
 # build the one event it acts on. What it decides is tested where it is
-# decided: `board_stream_refusal`, `strokes_from_attributes`, and `drain`,
+# decided: `board_stream_refusal`, `ink_from_attributes`, and `drain`,
 # which reads any stream of chunks rather than the SDK's reader alone.
 #
 # `create_interview`'s two comparisons on the insert rowcount are the one pair
