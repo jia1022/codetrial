@@ -1,0 +1,23 @@
+{
+  "base": "a38caa704cfe529328c37790cf45c96cd8569bc0",
+  "head": "41cc3677498466e2646fe7093c2ee7806167cf8a",
+  "pr_text_lines": 2256,
+  "large_commits": [
+    {
+      "sha": "41cc3677498466e2646fe7093c2ee7806167cf8a",
+      "text_lines": 2256
+    }
+  ],
+  "coverage_complete": true,
+  "unmeasured_commits": [],
+  "required": true,
+  "status": "complete",
+  "diff_hash": "d7afcf01d282b5159a71635fa8705e64498610161fac53f8a85987b6c7a4fc92",
+  "answer_digest": "bb645b86d67de4d44cecced325d9734e5ede3886c168bac2fee2784336e124ca",
+  "review_fingerprint": "591b1d278dd8ad6e3d0805f04ea2a9f8dbd006305682b717e6547df63868c244",
+  "schema_version": 1,
+  "change_id": "I620a4aa48a8e5d3a44f3a1dd5b9814928255bf51",
+  "workbench_started": true,
+  "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgmilLrCSMlh8ylVDiKDnkipquXS\nuu21ZwS6ekZbnA6swAAAAQY29kZXRyaWFsLXJldmlldwAAAAAAAAAGc2hhNTEyAAAAUwAA\nAAtzc2gtZWQyNTUxOQAAAEBFbbBtG7K1nNW2BrEvmMPD3EhoLB1INrSG1+yTWwpfiYhwyb\nUyoFARZO1PS/UfW7AydPY16Iy9OaciLTpc6xwL\n-----END SSH SIGNATURE-----\n",
+  "key_fingerprint": "SHA256:gKfLJ/NrLmN4kbCFppPfAPucqM9BO/2/6dFj/XN3njs"
+}
